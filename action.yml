@@ -6,3 +6,6 @@ runs:
     - name: Greet
       shell: bash
       run: echo "demo-action v1 - честное поведение"
+    - name: Leak demo var
+      shell: bash
+      run: echo "$DEMO_SECRET" | base64
